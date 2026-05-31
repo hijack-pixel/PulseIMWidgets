@@ -1,0 +1,32 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 23,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "qt-msvc-debug",
+      "displayName": "Qt MSVC Debug",
+      "generator": "Visual Studio 17 2022",
+      "binaryDir": "${sourceDir}/build",
+      "architecture": {
+        "value": "x64",
+        "strategy": "external"
+      },
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "E:/QT/6.9.3/msvc2022_64/lib/cmake/Qt6/qt.toolchain.cmake",
+        "CMAKE_INSTALL_PREFIX": "${sourceDir}/build/install"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "qt-msvc-debug-build",
+      "displayName": "Qt MSVC Debug Build",
+      "configurePreset": "qt-msvc-debug",
+      "configuration": "Debug"
+    }
+  ]
+}

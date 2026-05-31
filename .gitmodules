@@ -1,0 +1,3 @@
+[submodule "third_party/argon2"]
+	path = third_party/argon2
+	url = https://github.com/P-H-C/phc-winner-argon2.git
